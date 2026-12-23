@@ -44,7 +44,7 @@ const leadership = {
       image: "/images/department-heads/construction-management.png",
     },
     {
-      name: "Dr. Bachir Fayed",
+      name: "Dr. Hadjab Madani ",
       department: "GTU Common Core",
       role: "Head of GTU Common Core Department",
       image: "/images/department-heads/common-core.jpg",
